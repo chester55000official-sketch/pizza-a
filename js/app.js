@@ -4,8 +4,8 @@
 // Если хочешь, чтобы заказы сразу прилетали тебе в личку без запуска Python:
 // 1. Вставь токен бота от @BotFather в BOT_TOKEN
 // 2. Вставь свой цифровой Telegram ID (узнать можно в боте @userinfobot) в ADMIN_CHAT_ID
-const BOT_TOKEN = "";
-const ADMIN_CHAT_ID = "";
+const BOT_TOKEN = "9125885865:AAEUN4SFWaehIAxm9YNg3A6mk-PxmSOA2Sw";
+const ADMIN_CHAT_ID = "7526478947";
 // =========================================================================
 
 const tg = window.Telegram ? window.Telegram.WebApp : null;
